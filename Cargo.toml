@@ -45,7 +45,7 @@ path = "src/main.rs"
 # (ynishi/htl#204), so the macros see `htlx.*`, and `Htl::install_std`.
 htl = "0.5.1"
 anyhow = "1"
-eventsdb = { version = "0.5.0", features = ["sqlite"] }
+eventsdb = { version = "0.7.0", features = ["sqlite"] }
 # One current-thread runtime, owned by the store, which `block_on`s every call on it.
 # `time` as well as `rt`: eventsdb backs a contended write off with `tokio::time::sleep`,
 # and a runtime with no timer panics there instead of waiting.
