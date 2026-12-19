@@ -32,7 +32,7 @@ cardbox.prune = require("cardbox.prune")
 cardbox.compat = require("cardbox.compat")
 
 function cardbox.version(): string
-   return "0.1.3"
+   return "0.2.0"
 end
 
 return cardbox
